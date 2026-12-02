@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Viaja Claro Panamá</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #22c55e;
+      --yellow: #eab308;
+      --red: #ef4444;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      padding: 16px;
+      max-width: 540px;
+      margin-inline: auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 1.45rem;
+      color: var(--accent);
+    }
+    header p {
+      margin: 4px 0 0;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.05rem;
+      color: #e2e8f0;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+    label {
+      display: block;
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    input {
+      width: 100%;
+      padding: 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: #0f172a;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+    button {
+      width: 100%;
+      padding: 12px;
+      border: none;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-green { background: var(--green); color: #052e16; }
+    .btn-whatsapp { background: #25d366; color: #052e16; }
+    .btn-danger { background: transparent; border: 1px solid var(--red); color: var(--red); font-size: 0.85rem; padding: 8px; }
+    .semaforo {
+      margin-top: 12px;
+      padding: 12px;
+      border-radius: 10px;
+      font-weight: 700;
+      text-align: center;
+      display: none;
+    }
+    .verde { background: rgba(34, 197, 94, 0.18); border: 1px solid var(--green); color: #86efac; }
+    .amarillo { background: rgba(234, 179, 8, 0.18); border: 1px solid var(--yellow); color: #fde047; }
+    .rojo { background: rgba(239, 68, 68, 0.18); border: 1px solid var(--red); color: #fca5a5; }
+    .stat-row {
+      display: flex;
+      justify-content: space-between;
+      padding: 6px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+    .stat-row:last-child { border-bottom: none; }
+    .carrera-item {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px;
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.88rem;
+    }
+    .carrera-item small { color: var(--muted); display: block; }
+    pre {
+      background: #0f172a;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+      white-space: pre-wrap;
+      font-size: 0.82rem;
+      color: #e2e8f0;
+    }
+    footer {
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Viaja Claro Panamá</h1>
+    <p>Control real de rentabilidad por viaje y jornada</p>
+  </header>
+
+  <!-- 1. Parámetros del vehículo -->
+  <section class="card">
+    <h2>1. Costos operativos de tu vehículo</h2>
+    <div class="grid-2">
+      <div>
+        <label>Rendimiento (km / galón)</label>
+        <input type="number" id="rendimiento" value="40" step="0.1" />
+      </div>
+      <div>
+        <label>Precio galón ($)</label>
+        <input type="number" id="precioGalon" value="3.65" step="0.01" />
+      </div>
+      <div>
+        <label>Mantenimiento ($ / km)</label>
+        <input type="number" id="costoMant" value="0.06" step="0.01" />
+      </div>
+      <div>
+        <label>Desgaste vehículo ($ / km)</label>
+        <input type="number" id="costoDesgaste" value="0.07" step="0.01" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Evaluar y registrar carrera -->
+  <section class="card">
+    <h2>2. Evaluar / Registrar carrera</h2>
+    <label>Descripción o ruta de la carrera</label>
+    <input type="text" id="ruta" placeholder="Ej: Albrook - Costa del Este" />
+    <div class="grid-2" style="margin-top: 10px;">
+      <div>
+        <label>Tarifa cobrada ($)</label>
+        <input type="number" id="tarifa" placeholder="12.00" step="0.01" />
+      </div>
+      <div>
+        <label>Distancia total (km)</label>
+        <input type="number" id="km" placeholder="18" step="0.1" />
+      </div>
+      <div>
+        <label>Peajes / Corredor ($)</label>
+        <input type="number" id="peaje" value="0" step="0.01" />
+      </div>
+      <div>
+        <label>Otros gastos ($)</label>
+        <input type="number" id="otros" value="0" step="0.01" />
+      </div>
+    </div>
+
+    <button class="btn-primary" onclick="evaluarViaje()">Calcular rentabilidad del viaje</button>
+    <div id="resultadoViaje" class="semaforo"></div>
+    <button class="btn-green" onclick="agregarCarrera()">+ Agregar carrera al día</button>
+  </section>
+
+  <!-- 3. Resumen del día y WhatsApp -->
+  <section class="card">
+    <h2>3. Resumen de tu jornada</h2>
+    <div class="stat-row"><span>Carreras realizadas:</span><strong id="totalCarreras">0</strong></div>
+    <div class="stat-row"><span>Ingreso bruto:</span><strong id="totalBruto">$0.00</strong></div>
+    <div class="stat-row"><span>Combustible estimado:</span><strong id="totalComb">$0.00</strong></div>
+    <div class="stat-row"><span>Mantenimiento + Desgaste:</span><strong id="totalMantDesg">$0.00</strong></div>
+    <div class="stat-row"><span>Peajes y otros:</span><strong id="totalExtras">$0.00</strong></div>
+    <div class="stat-row"><span>Ganancia neta limpia:</span><strong id="totalNeto" style="color: var(--green);">$0.00</strong></div>
+    <div class="stat-row"><span>Porcentaje rentable del día:</span><strong id="porcentajeDia">0%</strong></div>
+
+    <div id="listaCarreras"></div>
+
+    <h2 style="margin-top: 16px;">Cuadro resumen para WhatsApp</h2>
+    <pre id="cuadroWhatsapp">Aún no hay carreras registradas hoy.</pre>
+    <button class="btn-whatsapp" onclick="copiarWhatsapp()">Copiar cuadro para WhatsApp</button>
+    <button class="btn-danger" onclick="reiniciarDia()">Reiniciar jornada</button>
+  </section>
+
+  <footer>
+    Viaja Claro Panamá · Estimación operativa orientativa para conductores.
+  </footer>
+
+  <script>
+    let carreras = JSON.parse(localStorage.getItem('vcp_carreras') || '[]');
+
+    function calcularDatos() {
+      const rendimiento = parseFloat(document.getElementById('rendimiento').value) || 40;
+      const precioGalon = parseFloat(document.getElementById('precioGalon').value) || 0;
+      const costoMant = parseFloat(document.getElementById('costoMant').value) || 0;
+      const costoDesgaste = parseFloat(document.getElementById('costoDesgaste').value) || 0;
+
+      const tarifa = parseFloat(document.getElementById('tarifa').value) || 0;
+      const km = parseFloat(document.getElementById('km').value) || 0;
+      const peaje = parseFloat(document.getElementById('peaje').value) || 0;
+      const otros = parseFloat(document.getElementById('otros').value) || 0;
+
+      const combustible = (km / rendimiento) * precioGalon;
+      const mant = km * costoMant;
+      const desgaste = km * costoDesgaste;
+      const costoTotal = combustible + mant + desgaste + peaje + otros;
+      const neto = tarifa - costoTotal;
+      const margen = tarifa > 0 ? (neto / tarifa) * 100 : 0;
+
+      return { tarifa, km, peaje, otros, combustible, mant, desgaste, costoTotal, neto, margen };
+    }
+
+    function evaluarViaje() {
+      const d = calcularDatos();
+      const box = document.getElementById('resultadoViaje');
+      if (d.tarifa <= 0 || d.km <= 0) {
+        alert('Ingresa la tarifa y los kilómetros del viaje.');
+        return;
+      }
+      box.style.display = 'block';
+      box.className = 'semaforo';
+
+      if (d.margen >= 45 && d.neto > 0) {
+        box.classList.add('verde');
+        box.innerHTML = `VERDE · Viaje Rentable<br>Ganancia neta: $${d.neto.toFixed(2)} (${d.margen.toFixed(0)}% limpio)`;
+      } else if (d.margen >= 25 && d.neto > 0) {
+        box.classList.add('amarillo');
+        box.innerHTML = `AMARILLO · Viaje Ajustado<br>Ganancia neta: $${d.neto.toFixed(2)} (${d.margen.toFixed(0)}% limpio)`;
+      } else {
+        box.classList.add('rojo');
+        box.innerHTML = `ROJO · No Rentable<br>Resultado neto: $${d.neto.toFixed(2)} (${d.margen.toFixed(0)}%)`;
+      }
+    }
+
+    function agregarCarrera() {
+      const ruta = document.getElementById('ruta').value.trim() || `Carrera #${carreras.length + 1}`;
+      const d = calcularDatos();
+      if (d.tarifa <= 0 || d.km <= 0) {
+        alert('Ingresa la tarifa y los kilómetros antes de agregar.');
+        return;
+      }
+      carreras.push({ ruta, ...d });
+      localStorage.setItem('vcp_carreras', JSON.stringify(carreras));
+      document.getElementById('ruta').value = '';
+      document.getElementById('tarifa').value = '';
+      document.getElementById('km').value = '';
+      document.getElementById('peaje').value = '0';
+      document.getElementById('otros').value = '0';
+      document.getElementById('resultadoViaje').style.display = 'none';
+      render();
+    }
+
+    function eliminarCarrera(idx) {
+      carreras.splice(idx, 1);
+      localStorage.setItem('vcp_carreras', JSON.stringify(carreras));
+      render();
+    }
+
+    function reiniciarDia() {
+      if (confirm('¿Seguro que deseas borrar las carreras de hoy?')) {
+        carreras = [];
+        localStorage.removeItem('vcp_carreras');
+        render();
+      }
+    }
+
+    function render() {
+      let bruto = 0, comb = 0, mantDesg = 0, extras = 0, neto = 0, totalKm = 0;
+      const lista = document.getElementById('listaCarreras');
+      lista.innerHTML = '';
+
+      carreras.forEach((c, i) => {
+        bruto += c.tarifa;
+        comb += c.combustible;
+        mantDesg += (c.mant + c.desgaste);
+        extras += (c.peaje + c.otros);
+        neto += c.neto;
+        totalKm += c.km;
+
+        const div = document.createElement('div');
+        div.className = 'carrera-item';
+        div.innerHTML = `
+          <div>
+            <strong>${i + 1}. ${c.ruta}</strong>
+            <small>Cobrado: $${c.tarifa.toFixed(2)} · ${c.km} km · Costos: $${c.costoTotal.toFixed(2)}</small>
+          </div>
+          <div style="text-align:right;">
+            <strong style="color:${c.neto >= 0 ? '#22c55e' : '#ef4444'}">$${c.neto.toFixed(2)}</strong><br>
+            <small style="cursor:pointer;color:#fca5a5;" onclick="eliminarCarrera(${i})">Quitar</small>
+          </div>
+        `;
+        lista.appendChild(div);
+      });
+
+      const pct = bruto > 0 ? ((neto / bruto) * 100) : 0;
+
+      document.getElementById('totalCarreras').textContent = carreras.length;
+      document.getElementById('totalBruto').textContent = `$${bruto.toFixed(2)}`;
+      document.getElementById('totalComb').textContent = `$${comb.toFixed(2)}`;
+      document.getElementById('totalMantDesg').textContent = `$${mantDesg.toFixed(2)}`;
+      document.getElementById('totalExtras').textContent = `$${extras.toFixed(2)}`;
+      document.getElementById('totalNeto').textContent = `$${neto.toFixed(2)}`;
+      document.getElementById('porcentajeDia').textContent = `${pct.toFixed(1)}%`;
+
+      const fecha = new Date().toLocaleDateString('es-PA');
+      let texto = `*VIAJA CLARO PANAMÁ - RESUMEN DEL DÍA*\n`;
+      texto += `Fecha: ${fecha}\n`;
+      texto += `----------------------------------\n`;
+      if (carreras.length === 0) {
+        texto += `Sin carreras registradas todavía.`;
+      } else {
+        carreras.forEach((c, i) => {
+          texto += `${i + 1}. ${c.ruta} (${c.km} km)\n`;
+          texto += `   Cobrado: $${c.tarifa.toFixed(2)} | Limpio: $${c.neto.toFixed(2)}\n`;
+        });
+        texto += `----------------------------------\n`;
+        texto += `Carreras: ${carreras.length} | Recorrido: ${totalKm.toFixed(1)} km\n`;
+        texto += `Ingreso bruto: $${bruto.toFixed(2)}\n`;
+        texto += `Combustible: -$${comb.toFixed(2)}\n`;
+        texto += `Mant. y desgaste: -$${mantDesg.toFixed(2)}\n`;
+        texto += `Peajes/otros: -$${extras.toFixed(2)}\n`;
+        texto += `*GANANCIA NETA: $${neto.toFixed(2)} (${pct.toFixed(1)}%)*`;
+      }
+      document.getElementById('cuadroWhatsapp').textContent = texto;
+    }
+
+    function copiarWhatsapp() {
+      const texto = document.getElementById('cuadroWhatsapp').textContent;
+      navigator.clipboard.writeText(texto).then(() => {
+        alert('Cuadro copiado. Ya puedes pegarlo en WhatsApp.');
+      });
+    }
+
+    render();
+  </script>
+</body>
+</html>
