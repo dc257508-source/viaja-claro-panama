@@ -37,7 +37,6 @@
       padding-bottom: 48px;
     }
 
-    /* Encabezado con Logo + Moneda Girando */
     header {
       background: linear-gradient(135deg, #0f2942 0%, #0284c7 100%);
       color: #ffffff;
@@ -64,22 +63,10 @@
       flex-shrink: 0;
       box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
     }
-    .brand-text {
-      text-align: left;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 1.38rem;
-      letter-spacing: -0.3px;
-      line-height: 1.15;
-    }
-    header p {
-      margin: 4px 0 0;
-      font-size: 0.8rem;
-      color: #e0f2fe;
-    }
+    .brand-text { text-align: left; }
+    header h1 { margin: 0; font-size: 1.38rem; letter-spacing: -0.3px; line-height: 1.15; }
+    header p { margin: 4px 0 0; font-size: 0.8rem; color: #e0f2fe; }
 
-    /* Monedita girando ($) */
     .spinning-coin {
       display: inline-flex;
       align-items: center;
@@ -114,7 +101,6 @@
       margin-bottom: 12px;
     }
 
-    /* Navegación */
     .tabs {
       display: grid;
       grid-template-columns: repeat(5, 1fr);
@@ -137,10 +123,7 @@
       cursor: pointer;
       margin: 0;
     }
-    .tab-btn.active {
-      background: var(--primary);
-      color: #ffffff;
-    }
+    .tab-btn.active { background: var(--primary); color: #ffffff; }
     .section { display: none; }
     .section.active { display: block; }
 
@@ -160,16 +143,8 @@
       justify-content: space-between;
       align-items: center;
     }
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
-    .grid-3 {
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr;
-      gap: 8px;
-    }
+    .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
     label {
       display: block;
       font-size: 0.76rem;
@@ -193,13 +168,7 @@
       background: #ffffff;
     }
 
-    /* Modos / Plataformas */
-    .plat-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 8px;
-      margin-bottom: 8px;
-    }
+    .plat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 8px; }
     .plat-btn {
       padding: 10px 8px;
       border-radius: 10px;
@@ -216,7 +185,22 @@
       color: var(--primary);
     }
 
-    /* Botones */
+    /* Leyenda rápida del semáforo */
+    .scale-legend {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 6px;
+      margin-top: 10px;
+      padding: 9px;
+      border-radius: 10px;
+      background: var(--card-soft);
+      border: 1px solid var(--border);
+      font-size: 0.73rem;
+      line-height: 1.35;
+    }
+    .scale-item { display: flex; align-items: center; gap: 5px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+
     .btn {
       width: 100%;
       padding: 12px;
@@ -241,13 +225,7 @@
       color: var(--red);
     }
 
-    /* Contraoferta */
-    .bid-row {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-top: 6px;
-    }
+    .bid-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-top: 6px; }
     .bid-btn {
       padding: 8px 4px;
       border-radius: 8px;
@@ -255,11 +233,10 @@
       background: var(--accent-soft);
       color: var(--primary);
       font-weight: 700;
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       cursor: pointer;
     }
 
-    /* Semáforo 4 Niveles (Rojo, Amarillo, Verde, Dorado VIP) */
     .semaforo-box {
       border-radius: 12px;
       padding: 14px;
@@ -276,7 +253,6 @@
       box-shadow: 0 4px 16px rgba(217, 119, 6, 0.28);
     }
 
-    /* Recuadro Dorado con Monedita Girando */
     .vip-coin-banner {
       display: none;
       align-items: center;
@@ -295,9 +271,7 @@
       cursor: pointer;
       text-align: center;
     }
-    .sem-gold .vip-coin-banner {
-      display: flex;
-    }
+    .sem-gold .vip-coin-banner { display: flex; }
 
     .sem-header {
       display: flex;
@@ -338,10 +312,9 @@
       border: 1px solid rgba(148, 163, 184, 0.4);
       font-size: 0.84rem;
       color: var(--text);
-      line-height: 1.4;
+      line-height: 1.42;
     }
 
-    /* Comparador */
     .comp-card {
       background: var(--card-soft);
       border: 1px solid var(--border);
@@ -349,10 +322,7 @@
       padding: 10px;
       margin-bottom: 10px;
     }
-    .comp-card.winner {
-      border: 2px solid var(--green);
-      background: var(--green-bg);
-    }
+    .comp-card.winner { border: 2px solid var(--green); background: var(--green-bg); }
     .trip-item {
       background: var(--card-soft);
       border: 1px solid var(--border);
@@ -370,14 +340,8 @@
       background: var(--accent-soft);
       color: var(--primary);
     }
-    .note {
-      font-size: 0.76rem;
-      color: var(--muted);
-      margin-top: 6px;
-      line-height: 1.4;
-    }
+    .note { font-size: 0.76rem; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 
-    /* Planes y Legal */
     .plan-box {
       border: 1px solid var(--border);
       border-radius: 12px;
@@ -385,10 +349,7 @@
       background: var(--card-soft);
       margin-bottom: 10px;
     }
-    .plan-highlight {
-      border: 2px solid var(--accent);
-      background: var(--accent-soft);
-    }
+    .plan-highlight { border: 2px solid var(--accent); background: var(--accent-soft); }
     .check-row {
       display: flex;
       align-items: flex-start;
@@ -398,12 +359,7 @@
       color: var(--text);
       line-height: 1.35;
     }
-    .check-row input {
-      width: 18px;
-      height: 18px;
-      margin-top: 2px;
-      accent-color: var(--accent);
-    }
+    .check-row input { width: 18px; height: 18px; margin-top: 2px; accent-color: var(--accent); }
     .promo-preview {
       background: var(--card-soft);
       border: 1px dashed var(--accent);
@@ -434,7 +390,7 @@
       </div>
       <div class="brand-text">
         <h1>Viaja Claro</h1>
-        <p>Copiloto rentable para profesionales y principiantes • Apps &amp; Taxi</p>
+        <p>Copiloto rentable para todo tipo de vehículo • Apps &amp; Taxi</p>
       </div>
     </div>
   </header>
@@ -443,7 +399,6 @@
     🎁 Prueba gratuita de 3 días activa • Luego $5/mes o $12 por 3 meses
   </div>
 
-  <!-- Navegación -->
   <div class="tabs">
     <button class="tab-btn active" onclick="openTab('tab-evaluar', this)">Evaluar</button>
     <button class="tab-btn" onclick="openTab('tab-comparar', this)">Comparar</button>
@@ -467,33 +422,44 @@
           <input type="number" id="platComision" value="11" step="0.5" oninput="evaluarViaje()" />
         </div>
         <div>
-          <label>Referencia de cobro</label>
-          <input type="text" id="platTipo" value="Oferta / Contraoferta" readonly style="color: var(--primary); font-weight:600; font-size:0.8rem;" />
+          <label>Meta Verde ($/km libre)</label>
+          <input type="number" id="metaPorKm" value="0.42" step="0.02" oninput="evaluarViaje()" />
         </div>
       </div>
 
+      <div class="scale-legend">
+        <div class="scale-item"><span class="dot" style="background:var(--red);"></span><span><strong>Rojo (&lt;$0.30/km):</strong> Regalas</span></div>
+        <div class="scale-item"><span class="dot" style="background:var(--yellow);"></span><span><strong>Amarillo ($0.30–$0.41):</strong> Justa</span></div>
+        <div class="scale-item"><span class="dot" style="background:var(--green);"></span><span><strong>Verde ($0.42/km):</strong> Cumples</span></div>
+        <div class="scale-item"><span class="dot" style="background:var(--gold);"></span><span><strong>Dorado (≥$0.50/km):</strong> ¡Excelente!</span></div>
+      </div>
+
+      <p class="note" style="margin-bottom:0;">
+        Cálculo aproximado y orientativo según el gasto real de tu vehículo en <strong>Mi Carro</strong> (gasolina, aceite, llantas y desgaste).
+      </p>
+
       <div id="taxiAviso" style="display:none;" class="sugerencia-box">
-        🚕 <strong>Guía para Taxi:</strong> Mide la distancia en <strong>Waze</strong>, ingrésala aquí y revisa el cálculo referencial. Recuerda que <strong>la referencia final de cobro debe basarse en la tarjeta de tarifas visible</strong> del vehículo y la normativa correspondiente. Evalúa con calma sin despreciar por impulso carreras rentables ni regalar tu carro en rutas mal pagadas.
+        🚕 <strong>Guía para Taxi:</strong> Mide la distancia en <strong>Waze</strong>, ingrésala aquí y revisa el cálculo aproximado. Recuerda que <strong>la referencia final de cobro debe basarse en la tarjeta de tarifas visible</strong> del vehículo y la normativa correspondiente.
       </div>
     </div>
 
     <div class="card">
       <h2>2. Evalúa tu Carrera</h2>
       <label>Ruta / Referencia (Opcional)</label>
-      <input type="text" id="rutaNombre" placeholder="Ej: Manzana 130716 - Altos de San Francisco" />
+      <input type="text" id="rutaNombre" value="Condado del Rey - Albrook Mall (Camino de Cruces)" />
 
       <div class="grid-3">
         <div>
           <label>Oferta / Cobro ($)</label>
-          <input type="number" id="tarifa" value="2.50" step="0.10" oninput="evaluarViaje()" />
+          <input type="number" id="tarifa" value="5.00" step="0.10" oninput="evaluarViaje()" />
         </div>
         <div>
           <label>Distancia (km)</label>
-          <input type="number" id="distancia" value="3.8" step="0.1" oninput="evaluarViaje()" />
+          <input type="number" id="distancia" value="9.0" step="0.1" oninput="evaluarViaje()" />
         </div>
         <div>
           <label>Tiempo (min)</label>
-          <input type="number" id="minutos" value="12" step="1" oninput="evaluarViaje()" />
+          <input type="number" id="minutos" value="18" step="1" oninput="evaluarViaje()" />
         </div>
       </div>
 
@@ -513,28 +479,25 @@
         </div>
       </div>
 
-      <!-- Botones rápidos de contraoferta -->
       <div id="bidControls">
         <label>Subir contraoferta rápido:</label>
         <div class="bid-row">
           <button class="bid-btn" onclick="subirOferta(0.30)">+$0.30</button>
-          <button class="bid-btn" onclick="subirOferta(0.60)">+$0.60</button>
+          <button class="bid-btn" style="background:var(--green-bg); color:var(--green); border-color:var(--green);" onclick="aplicarOfertaIdeal()">Verde ($0.42)</button>
+          <button class="bid-btn" style="background:#fef3c7; color:#b45309; border-color:#f59e0b;" onclick="aplicarOfertaDorada()">Dorado ($0.50)</button>
           <button class="bid-btn" onclick="subirOferta(1.00)">+$1.00</button>
-          <button class="bid-btn" style="background:var(--green); color:#fff; border-color:var(--green);" onclick="aplicarOfertaIdeal()">Ideal Verde</button>
         </div>
       </div>
 
-      <!-- Acceso rápido Waze -->
       <div id="wazeBox" style="display:none;">
         <label>Medición de ruta:</label>
         <button class="btn btn-dark" onclick="abrirWaze()">Abrir Waze para ver distancia y ruta</button>
       </div>
 
-      <!-- Resultado Semáforo 4 Niveles (Dorado VIP con Monedita Girando) -->
       <div id="semaforoBox" class="semaforo-box">
         <div class="vip-coin-banner" onclick="agregarCarrera()" title="Toca para registrar esta carrera Dorado VIP">
           <span class="spinning-coin">$</span>
-          <span>CARRERA DORADA VIP — ¡TÓCALA Y APROVÉCHALA!</span>
+          <span>¡LO LOGRASTE! DORADO VIP — EXCELENTE CARRERA</span>
           <span class="spinning-coin">$</span>
         </div>
         <div class="sem-header">
@@ -550,15 +513,15 @@
           <span id="resAppPeaje">-$0.00</span>
         </div>
         <div class="stat-line">
-          <span>Costo carro (Combustible + Mant. + Desgaste):</span>
+          <span>Costo estimado carro (Gas + Mant. + Desg.):</span>
           <span id="resCarro">-$0.00</span>
         </div>
         <div class="stat-line" style="font-size:0.98rem; padding-top:6px;">
-          <span><strong>Ganancia Neta Orientativa:</strong></span>
+          <span><strong>Ganancia Neta Aproximada:</strong></span>
           <strong id="resNeta">$0.00</strong>
         </div>
         <div class="stat-line">
-          <span>Rendimiento por km / por hora:</span>
+          <span>Rendimiento neto / km y hora:</span>
           <strong id="resRatios">$0.00/km • $0.00/h</strong>
         </div>
         <div id="semSugerencia" class="sugerencia-box"></div>
@@ -572,7 +535,7 @@
   <div id="tab-comparar" class="section">
     <div class="card">
       <h2>Comparar Ofertas en Pantalla</h2>
-      <p class="note" style="margin-top:0;">Compara 2 o 3 opciones al momento para tomar decisiones con números claros.</p>
+      <p class="note" style="margin-top:0;">Compara 2 o 3 opciones al momento con base en el gasto aproximado de tu vehículo.</p>
 
       <div class="comp-card" id="compCard1">
         <div class="grid-2">
@@ -587,12 +550,12 @@
           </div>
           <div>
             <label style="margin-top:0;">Tarifa ($)</label>
-            <input type="number" id="c1Tarifa" value="4.50" step="0.25" />
+            <input type="number" id="c1Tarifa" value="5.00" step="0.25" />
           </div>
         </div>
         <div class="grid-3">
-          <div><label>Km</label><input type="number" id="c1Km" value="7" step="0.5" /></div>
-          <div><label>Minutos</label><input type="number" id="c1Min" value="15" /></div>
+          <div><label>Km</label><input type="number" id="c1Km" value="9.0" step="0.5" /></div>
+          <div><label>Minutos</label><input type="number" id="c1Min" value="18" /></div>
           <div><label>Peaje ($)</label><input type="number" id="c1Peaje" value="0" step="0.25" /></div>
         </div>
         <div id="c1Res" class="note" style="font-weight:700;"></div>
@@ -603,19 +566,19 @@
           <div>
             <label style="margin-top:0;">Opción B — Tipo / Comisión</label>
             <select id="c2Plat">
-              <option value="App Subasta (11%)|11">App Subasta (11%)</option>
+              <option value="App Subasta (11%)|11" selected>App Subasta (11%)</option>
               <option value="App Estándar (20%)|20">App Estándar (20%)</option>
               <option value="App Estándar (25%)|25">App Estándar (25%)</option>
-              <option value="Taxi / Directo (0%)|0" selected>Taxi / Directo (0%)</option>
+              <option value="Taxi / Directo (0%)|0">Taxi / Directo (0%)</option>
             </select>
           </div>
           <div>
             <label style="margin-top:0;">Tarifa ($)</label>
-            <input type="number" id="c2Tarifa" value="6.00" step="0.25" />
+            <input type="number" id="c2Tarifa" value="5.90" step="0.25" />
           </div>
         </div>
         <div class="grid-3">
-          <div><label>Km</label><input type="number" id="c2Km" value="9" step="0.5" /></div>
+          <div><label>Km</label><input type="number" id="c2Km" value="9.0" step="0.5" /></div>
           <div><label>Minutos</label><input type="number" id="c2Min" value="18" /></div>
           <div><label>Peaje ($)</label><input type="number" id="c2Peaje" value="0" step="0.25" /></div>
         </div>
@@ -635,13 +598,13 @@
           </div>
           <div>
             <label style="margin-top:0;">Tarifa ($)</label>
-            <input type="number" id="c3Tarifa" value="7.50" step="0.25" />
+            <input type="number" id="c3Tarifa" value="6.70" step="0.25" />
           </div>
         </div>
         <div class="grid-3">
-          <div><label>Km</label><input type="number" id="c3Km" value="12" step="0.5" /></div>
-          <div><label>Minutos</label><input type="number" id="c3Min" value="25" /></div>
-          <div><label>Peaje ($)</label><input type="number" id="c3Peaje" value="1.25" step="0.25" /></div>
+          <div><label>Km</label><input type="number" id="c3Km" value="9.0" step="0.5" /></div>
+          <div><label>Minutos</label><input type="number" id="c3Min" value="18" /></div>
+          <div><label>Peaje ($)</label><input type="number" id="c3Peaje" value="0" step="0.25" /></div>
         </div>
         <div id="c3Res" class="note" style="font-weight:700;"></div>
       </div>
@@ -651,88 +614,105 @@
     </div>
   </div>
 
-  <!-- SECCIÓN 3: PERFIL DEL VEHÍCULO -->
+  <!-- SECCIÓN 3: PERFIL DEL VEHÍCULO (COMPACTOS, SEDANES, SUVs Y CARROS GRANDES 5+ PASAJEROS) -->
   <div id="tab-vehiculo" class="section">
     <div class="card">
-      <h2>Perfil de tu Vehículo</h2>
-      <p class="note" style="margin-top:0;">Ideal para profesionales y principiantes: configura tu vehículo y el precio local del combustible para conocer tu costo real por kilómetro.</p>
+      <h2>Configuración de tu Vehículo</h2>
+      <p class="note" style="margin-top:0;">
+        <strong>Apto para todo vehículo (4, 5, 7 o más pasajeros):</strong> selecciona tu categoría o ingresa los datos exactos de tu carro para calcular su gasto aproximado por kilómetro.
+      </p>
 
       <div class="grid-2">
         <div>
-          <label>Marca</label>
-          <input type="text" id="vehMarca" placeholder="Ej: Hyundai / Kia / Toyota" onchange="guardarVehiculo()" />
+          <label>Marca de tu vehículo</label>
+          <input type="text" id="vehMarca" value="Toyota" placeholder="Ej: Toyota, Hyundai, Kia, Mitsubishi..." onchange="guardarVehiculo()" />
         </div>
         <div>
-          <label>Modelo</label>
-          <input type="text" id="vehModelo" placeholder="Ej: Accent / Rio / Yaris" onchange="guardarVehiculo()" />
+          <label>Modelo y motor</label>
+          <input type="text" id="vehModelo" value="Raize 1.2L" placeholder="Ej: Raize, Avanza, Xpander, Carnival..." onchange="guardarVehiculo()" />
         </div>
       </div>
 
       <div class="grid-2">
         <div>
           <label>Año</label>
-          <input type="number" id="vehAnio" value="2020" onchange="aplicarPerfilAuto()" />
+          <input type="number" id="vehAnio" value="2024" onchange="aplicarPerfilAuto()" />
         </div>
         <div>
-          <label>Tipo de Vehículo</label>
-          <select id="vehTipo" onchange="aplicarPerfilAuto()">
-            <option value="sedan_eco" selected>Sedán Económico</option>
-            <option value="sedan_med">Sedán Mediano</option>
-            <option value="suv">SUV / Camioneta</option>
-            <option value="diesel">Diésel / Comercial</option>
+          <label>Capacidad de pasajeros</label>
+          <select id="vehPasajeros" onchange="guardarVehiculo()">
+            <option value="Hasta 5 pasajeros (Estándar)" selected>Hasta 5 pasajeros (Estándar)</option>
+            <option value="5 a 7 pasajeros (3 Filas / XL)">5 a 7 pasajeros (3 Filas / XL)</option>
+            <option value="8 o más pasajeros (Minivan / Panel)">8 o más pasajeros (Minivan / Panel)</option>
           </select>
         </div>
       </div>
 
+      <div>
+        <label>Categoría / Perfil de consumo del vehículo</label>
+        <select id="vehTipo" onchange="aplicarPerfilAuto()">
+          <option value="raize_eco" selected>Compacto / SUV 1.2L (Ej. Raize — hasta 5 pas.)</option>
+          <option value="sedan_eco">Sedán Económico 1.4L–1.6L (hasta 5 pas.)</option>
+          <option value="sedan_med">Sedán Mediano 1.8L–2.0L (hasta 5 pas.)</option>
+          <option value="suv">SUV Mediana 2.0L+ (5 pas.)</option>
+          <option value="xl_3filas">Carro Grande 3 Filas / SUV XL (5–7 pas. — Avanza, Xpander, Ertiga)</option>
+          <option value="van_grande">Carro Grande Minivan / Panel (7–12 pas. — Carnival, H1, Hiace)</option>
+          <option value="diesel">Diésel / Comercial</option>
+        </select>
+      </div>
+
       <div class="grid-2">
         <div>
-          <label>Combustible</label>
+          <label>Tipo de combustible</label>
           <select id="vehCombustible" onchange="aplicarPrecioCombustible()">
-            <option value="91" selected>Gasolina 91</option>
+            <option value="91" selected>Gasolina 91 ($1.02/L)</option>
             <option value="95">Gasolina 95</option>
             <option value="diesel">Diésel</option>
           </select>
         </div>
         <div>
-          <label>Precio por galón ($)</label>
-          <input type="number" id="precioGalon" value="3.45" step="0.01" onchange="guardarVehiculo()" />
+          <label>Precio local por galón ($)</label>
+          <input type="number" id="precioGalon" value="3.86" step="0.01" onchange="guardarVehiculo()" />
         </div>
       </div>
 
       <div class="grid-3">
         <div>
           <label>Rend. (km/gal)</label>
-          <input type="number" id="kmPorGalon" value="42" step="1" onchange="guardarVehiculo()" />
+          <input type="number" id="kmPorGalon" value="51" step="1" onchange="guardarVehiculo()" />
         </div>
         <div>
-          <label>Mant. ($/km)</label>
-          <input type="number" id="costoMant" value="0.05" step="0.01" onchange="guardarVehiculo()" />
+          <label>Aceite/Mant. ($/km)</label>
+          <input type="number" id="costoMant" value="0.04" step="0.005" onchange="guardarVehiculo()" />
         </div>
         <div>
-          <label>Desgaste ($/km)</label>
-          <input type="number" id="costoDesgaste" value="0.06" step="0.01" onchange="guardarVehiculo()" />
+          <label>Llantas/Desg. ($/km)</label>
+          <input type="number" id="costoDesgaste" value="0.045" step="0.005" onchange="guardarVehiculo()" />
         </div>
       </div>
 
       <div class="sugerencia-box" id="resumenCostoKm" style="margin-top:12px;">
-        Costo operativo total de tu vehículo: <strong>$0.19 / km</strong>
+        Costo operativo aproximado de tu vehículo: <strong>$0.16 / km</strong>
       </div>
+      <p class="note">
+        * Este cálculo es una referencia aproximada basada en los datos de tu vehículo (combustible, cambios de aceite, llantas y desgaste mecánico).
+      </p>
     </div>
   </div>
 
   <!-- SECCIÓN 4: CIERRE DE JORNADA Y WHATSAPP -->
   <div id="tab-jornada" class="section">
     <div class="card">
-      <h2>Resumen Real del Día</h2>
+      <h2>Resumen Aproximado del Día</h2>
       <div class="stat-line"><span>Conductor:</span><strong id="jorConductor">No registrado</strong></div>
-      <div class="stat-line"><span>Vehículo activo:</span><strong id="jorVehiculo">Sedán Económico</strong></div>
+      <div class="stat-line"><span>Vehículo activo:</span><strong id="jorVehiculo">Toyota Raize 1.2L (2024)</strong></div>
       <div class="stat-line"><span>Carreras completadas:</span><strong id="jorCount">0</strong></div>
       <div class="stat-line"><span>Kilómetros recorridos:</span><strong id="jorKm">0.0 km</strong></div>
       <div class="stat-line"><span>Total cobrado (Bruto):</span><strong id="jorBruto">$0.00</strong></div>
       <div class="stat-line"><span>Comisiones Apps + Peajes:</span><span id="jorApps">-$0.00</span></div>
-      <div class="stat-line"><span>Reserva Combustible + Mant. + Desgaste:</span><span id="jorCarro">-$0.00</span></div>
+      <div class="stat-line"><span>Fondo Gasolina + Aceite + Llantas/Desg.:</span><span id="jorCarro">-$0.00</span></div>
       <div class="stat-line" style="font-size:1.05rem; padding-top:8px; color:var(--green);">
-        <span><strong>GANANCIA NETA ORIENTATIVA:</strong></span>
+        <span><strong>GANANCIA NETA APROXIMADA:</strong></span>
         <strong id="jorNeta">$0.00</strong>
       </div>
 
@@ -765,7 +745,7 @@
 
       <label class="check-row">
         <input type="checkbox" id="regAcepto" />
-        <span>Acepto las condiciones de uso de <strong>Viaja Claro</strong> y comprendo que esta aplicación funciona localmente en mi dispositivo sin recopilar, almacenar ni vender mis datos personales en servidores externos, y que sus cálculos son orientativos.</span>
+        <span>Acepto las condiciones de uso de <strong>Viaja Claro</strong> y comprendo que esta aplicación funciona localmente en mi dispositivo sin recopilar, almacenar ni vender mis datos personales en servidores externos, y que sus cálculos son aproximados y orientativos.</span>
       </label>
 
       <button class="btn btn-dark" onclick="guardarRegistro()">Activar prueba gratis (3 días)</button>
@@ -802,10 +782,10 @@
       <p class="note" style="margin-top:0;">Usa este texto junto a tu código QR para invitar a conductores profesionales y principiantes:</p>
       <div id="textoPromo" class="promo-preview">🚀 *VIAJA CLARO — Tu Copiloto Rentable en la Calle*
 
-Viaja Claro es excelente tanto para conductores profesionales como para principiantes que aún están aprendiendo a calcular cuánto les cuesta realmente mover su carro. Conoce tu costo por kilómetro —combustible, mantenimiento y desgaste— y toma decisiones claras sin despreciar carreras buenas ni regalar tu trabajo.
+Viaja Claro es ideal tanto para conductores profesionales como para principiantes, ya sea que manejes sedán, SUV o carro grande de 5 o más pasajeros. Configura tu vehículo, consumo y combustible para saber al instante si regalas tu trabajo (Rojo/Amarillo), cumples tu meta ($0.42/km en Verde) o ¡lo lograste con excelencia ($0.50+/km en Dorado VIP)!
 
 🪙 *Semáforo de 4 niveles (Rojo / Amarillo / Verde / Dorado VIP con monedita)* antes de aceptar.
-✅ *Contraoferta rápida* para mejorar ofertas en apps.
+✅ *Contraoferta rápida* para alcanzar Verde o Dorado VIP en apps.
 🚕 *Guía para Taxi + Waze* para cotizar con referencia (respetando siempre la tarjeta visible de tarifas).
 🔒 *100% Privado:* Funciona en tu dispositivo; no recopilamos ni vendemos tus datos.
 
@@ -819,13 +799,14 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
   </div>
 
   <div class="legal-footer">
-    <strong>Aviso importante:</strong> <strong>Viaja Claro</strong> es una herramienta independiente de apoyo y cálculo orientativo; no tiene afiliación ni respaldo oficial de plataformas de movilidad (como inDrive, Uber, DiDi o SerVIP Panamá). Para servicios de taxi, los valores mostrados son solo una referencia y el cobro debe basarse en la tarjeta de tarifas visible del vehículo y la normativa vigente. Los datos ingresados se almacenan localmente en tu dispositivo.
+    <strong>Aviso importante:</strong> <strong>Viaja Claro</strong> es una herramienta independiente de apoyo cuyo cálculo es <strong>aproximado y orientativo</strong> según los datos del vehículo ingresados por cada conductor; no tiene afiliación ni respaldo oficial de plataformas de movilidad (como inDrive, Uber, DiDi o SerVIP Panamá). Para servicios de taxi, los valores mostrados son solo una referencia y el cobro debe basarse en la tarjeta de tarifas visible del vehículo y la normativa vigente. Los datos ingresados se almacenan localmente en tu dispositivo.
   </div>
 
 <script>
   let modoActual = 'Apps (inDrive / Plataformas)';
   let permiteContraoferta = true;
   let ofertaIdealCalculada = 0;
+  let ofertaDoradaCalculada = 0;
   let carreras = JSON.parse(localStorage.getItem('vcp_carreras') || '[]');
 
   function num(id) {
@@ -847,7 +828,6 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
     document.querySelectorAll('.plat-btn').forEach(b => b.classList.remove('selected'));
     btn.classList.add('selected');
     document.getElementById('platComision').value = comisionDef;
-    document.getElementById('platTipo').value = esApp ? 'Oferta / Contraoferta' : 'Guía Taxi (Tarjeta visible)';
     document.getElementById('bidControls').style.display = esApp ? 'block' : 'none';
     document.getElementById('wazeBox').style.display = esApp ? 'none' : 'block';
     document.getElementById('taxiAviso').style.display = esApp ? 'none' : 'block';
@@ -872,6 +852,13 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
     }
   }
 
+  function aplicarOfertaDorada() {
+    if (ofertaDoradaCalculada > 0) {
+      document.getElementById('tarifa').value = ofertaDoradaCalculada.toFixed(2);
+      evaluarViaje();
+    }
+  }
+
   function abrirWaze() {
     window.open('https://waze.com/ul', '_blank', 'noopener,noreferrer');
   }
@@ -886,17 +873,22 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
 
   function calcularMetricas(tarifa, km, min, peaje, comisionPct) {
     const cKm = costoPorKmVehiculo();
+    const metaKm = Math.max(num('metaPorKm'), 0.10);
+    const metaDoradaKm = Math.max(metaKm + 0.08, 0.50);
     const costoCarro = km * cKm;
     const costoComision = tarifa * (comisionPct / 100);
     const gananciaNeta = tarifa - costoComision - peaje - costoCarro;
     const netoPorKm = km > 0 ? gananciaNeta / km : 0;
     const netoPorHora = min > 0 ? (gananciaNeta / min) * 60 : 0;
 
-    const metaNeta = Math.max(km * 0.42, (min / 60) * 8.20, 1.40);
     const factorCom = Math.max(1 - (comisionPct / 100), 0.1);
-    const tarifaIdeal = Math.ceil(((metaNeta + peaje + costoCarro) / factorCom) * 10) / 10;
+    const metaNetaVerde = Math.max(km * metaKm, 1.50);
+    const metaNetaDorada = Math.max(km * metaDoradaKm, 1.85);
 
-    return { tarifa, km, min, peaje, costoCarro, costoComision, gananciaNeta, netoPorKm, netoPorHora, tarifaIdeal };
+    const tarifaIdeal = Math.ceil(((metaNetaVerde + peaje + costoCarro) / factorCom) * 20) / 20;
+    const tarifaDorada = Math.ceil(((metaNetaDorada + peaje + costoCarro) / factorCom) * 20) / 20;
+
+    return { tarifa, km, min, peaje, costoCarro, costoComision, gananciaNeta, netoPorKm, netoPorHora, tarifaIdeal, tarifaDorada, metaKm, metaDoradaKm };
   }
 
   function evaluarViaje() {
@@ -908,6 +900,7 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
 
     const m = calcularMetricas(tarifa, km, min, peaje, com);
     ofertaIdealCalculada = m.tarifaIdeal;
+    ofertaDoradaCalculada = m.tarifaDorada;
 
     const box = document.getElementById('semaforoBox');
     const badge = document.getElementById('semBadge');
@@ -926,36 +919,38 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
     document.getElementById('resNeta').textContent = `$${m.gananciaNeta.toFixed(2)}`;
     document.getElementById('resRatios').textContent = `$${m.netoPorKm.toFixed(2)}/km • $${m.netoPorHora.toFixed(2)}/h`;
 
-    if (m.gananciaNeta <= 0 || m.netoPorKm < 0.25 || m.netoPorHora < 6.00) {
+    if (m.gananciaNeta <= 0 || m.netoPorKm < 0.30 || m.netoPorHora < 6.00) {
       box.classList.add('sem-red');
       badge.className = 'sem-badge badge-red';
-      badge.textContent = 'ROJO — NO CONVIENE';
-      titulo.textContent = `${modoActual}: Margen bajo`;
+      badge.textContent = 'ROJO — REGALAS TU CARRO';
+      titulo.textContent = `${modoActual}: No conviene`;
       sug.innerHTML = permiteContraoferta
-        ? `💡 <strong>Contraoferta orientativa:</strong> Subir a <strong>$${m.tarifaIdeal.toFixed(2)}</strong> acerca la carrera a VERDE.`
-        : `⚠️ Referencia baja para costo y tiempo. Revisa la tarjeta visible de tarifas antes de decidir.`;
-    } else if (m.netoPorKm < 0.42 || m.netoPorHora < 8.20) {
+        ? `🛑 <strong>Estás regalando desgaste y tiempo.</strong> Contraoferta a <strong>$${m.tarifaIdeal.toFixed(2)}</strong> para cumplir en <strong>VERDE ($${m.metaKm.toFixed(2)}/km)</strong> o a <strong>$${m.tarifaDorada.toFixed(2)}</strong> para lograr <strong>DORADO VIP ($${m.metaDoradaKm.toFixed(2)}/km)</strong>.`
+        : `⚠️ Margen muy bajo para el gasto del vehículo. Revisa la tarjeta visible de tarifas antes de decidir.`;
+    } else if (m.netoPorKm < (m.metaKm - 0.005) || m.netoPorHora < 7.50) {
       box.classList.add('sem-yellow');
       badge.className = 'sem-badge badge-yellow';
       badge.textContent = 'AMARILLO — JUSTA';
-      titulo.textContent = `${modoActual}: Margen aceptable`;
+      titulo.textContent = `${modoActual}: Aceptable / De paso`;
       sug.innerHTML = permiteContraoferta
-        ? `💡 Deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos orientativos. Si subes a <strong>$${m.tarifaIdeal.toFixed(2)}</strong> pasa a VERDE.`
-        : `⚖️ Deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos orientativos. Úsala como guía junto a tu tarjeta visible.`;
-    } else if (m.netoPorKm >= 0.52 && m.netoPorHora >= 9.80) {
+        ? `🟡 <strong>Cubre gastos pero aún no llegas a tu meta:</strong> deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos aprox. ($${m.netoPorKm.toFixed(2)}/km). Sube a <strong>$${m.tarifaIdeal.toFixed(2)}</strong> para cumplir en <strong>VERDE ($${m.metaKm.toFixed(2)}/km)</strong>, o a <strong>$${m.tarifaDorada.toFixed(2)}</strong> para llegar a <strong>DORADO VIP ($${m.metaDoradaKm.toFixed(2)}/km)</strong>.`
+        : `⚖️ Deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos aprox. Úsala como guía junto a tu tarjeta visible.`;
+    } else if (m.netoPorKm >= (m.metaDoradaKm - 0.005) && m.netoPorHora >= 9.50) {
       box.classList.add('sem-gold');
       badge.className = 'sem-badge badge-gold';
-      badge.textContent = '🪙 DORADO VIP';
-      titulo.textContent = `${modoActual}: Excelencia total`;
-      sug.innerHTML = `✨ <strong>¡Gran oportunidad!</strong> Te deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos orientativos ($${m.netoPorHora.toFixed(2)}/h).`;
+      badge.textContent = '🪙 DORADO — ¡LO LOGRASTE!';
+      titulo.textContent = `${modoActual}: Excelente`;
+      sug.innerHTML = `🏆 <strong>¡Lo lograste — Excelente!</strong> Alcanzaste el nivel de los veteranos (<strong>$${m.netoPorKm.toFixed(2)}/km</strong> libres • <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos aprox. en el bolsillo).`;
       btnGuardar.className = 'btn btn-gold-cta';
       btnGuardar.textContent = '🪙 ¡TOMAR / GUARDAR CARRERA DORADA VIP!';
     } else {
       box.classList.add('sem-green');
       badge.className = 'sem-badge badge-green';
-      badge.textContent = 'VERDE — ¡ACEPTA!';
-      titulo.textContent = `${modoActual}: Carrera rentable`;
-      sug.innerHTML = `✅ Buen margen orientativo: <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos. No desprecies una carrera sana sin revisar los números.`;
+      badge.textContent = 'VERDE — ¡CUMPLES!';
+      titulo.textContent = `${modoActual}: Meta cumplida`;
+      sug.innerHTML = permiteContraoferta
+        ? `✅ <strong>¡Cumples tu meta ($${m.metaKm.toFixed(2)}/km)!</strong> Te deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos aprox. Si quieres buscar excelencia <strong>DORADO VIP ($${m.metaDoradaKm.toFixed(2)}/km)</strong>, intenta contraofertar a <strong>$${m.tarifaDorada.toFixed(2)}</strong>.`
+        : `✅ <strong>¡Cumples tu meta ($${m.metaKm.toFixed(2)}/km)!</strong> Te deja <strong>$${m.gananciaNeta.toFixed(2)}</strong> netos aprox.`;
     }
   }
 
@@ -973,51 +968,69 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       }
       const m = calcularMetricas(tarifa, km, min, peaje, parseFloat(comStr));
       document.getElementById(`c${i}Res`).innerHTML =
-        `Neta: <span style="color:var(--green)">$${m.gananciaNeta.toFixed(2)}</span> | $${m.netoPorKm.toFixed(2)}/km | $${m.netoPorHora.toFixed(2)}/h`;
+        `Neta aprox.: <span style="color:var(--green)">$${m.gananciaNeta.toFixed(2)}</span> | $${m.netoPorKm.toFixed(2)}/km | $${m.netoPorHora.toFixed(2)}/h`;
       return { idx: i, plat, ...m };
     }).filter(Boolean);
 
     if (!opciones.length) return;
-    opciones.sort((a, b) => b.netoPorHora - a.netoPorHora);
+    opciones.sort((a, b) => b.netoPorKm - a.netoPorKm);
     const mejor = opciones[0];
     document.getElementById(`compCard${mejor.idx}`).classList.add('winner');
 
     const ver = document.getElementById('compVeredicto');
     ver.style.display = 'block';
-    ver.innerHTML = `🏆 <strong>Mejor opción orientativa: ${mejor.plat} (Opción ${mejor.idx === 1 ? 'A' : mejor.idx === 2 ? 'B' : 'C'})</strong><br>
-      Deja <strong>$${mejor.gananciaNeta.toFixed(2)}</strong> netos ($${mejor.netoPorHora.toFixed(2)} por hora).`;
+    ver.innerHTML = `🏆 <strong>Mejor opción aproximada: ${mejor.plat} (Opción ${mejor.idx === 1 ? 'A' : mejor.idx === 2 ? 'B' : 'C'})</strong><br>
+      Deja <strong>$${mejor.gananciaNeta.toFixed(2)}</strong> netos aprox. ($${mejor.netoPorKm.toFixed(2)}/km • $${mejor.netoPorHora.toFixed(2)}/h).`;
   }
 
   function aplicarPerfilAuto() {
     const tipo = document.getElementById('vehTipo').value;
     const anio = num('vehAnio');
-    const factorAnio = anio < 2016 ? 0.02 : 0;
+    const factorAnio = anio < 2018 ? 0.015 : 0;
 
-    if (tipo === 'sedan_eco') {
-      document.getElementById('kmPorGalon').value = 42;
-      document.getElementById('costoMant').value = (0.05 + factorAnio).toFixed(2);
-      document.getElementById('costoDesgaste').value = 0.06;
+    if (tipo === 'raize_eco') {
+      document.getElementById('kmPorGalon').value = 51;
+      document.getElementById('costoMant').value = (0.04 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.045;
+      document.getElementById('vehPasajeros').value = 'Hasta 5 pasajeros (Estándar)';
+    } else if (tipo === 'sedan_eco') {
+      document.getElementById('kmPorGalon').value = 44;
+      document.getElementById('costoMant').value = (0.045 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.05;
+      document.getElementById('vehPasajeros').value = 'Hasta 5 pasajeros (Estándar)';
     } else if (tipo === 'sedan_med') {
-      document.getElementById('kmPorGalon').value = 35;
-      document.getElementById('costoMant').value = (0.06 + factorAnio).toFixed(2);
-      document.getElementById('costoDesgaste').value = 0.07;
+      document.getElementById('kmPorGalon').value = 36;
+      document.getElementById('costoMant').value = (0.055 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.065;
+      document.getElementById('vehPasajeros').value = 'Hasta 5 pasajeros (Estándar)';
     } else if (tipo === 'suv') {
       document.getElementById('kmPorGalon').value = 28;
-      document.getElementById('costoMant').value = (0.08 + factorAnio).toFixed(2);
-      document.getElementById('costoDesgaste').value = 0.09;
+      document.getElementById('costoMant').value = (0.075 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.085;
+      document.getElementById('vehPasajeros').value = 'Hasta 5 pasajeros (Estándar)';
+    } else if (tipo === 'xl_3filas') {
+      document.getElementById('kmPorGalon').value = 30;
+      document.getElementById('costoMant').value = (0.065 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.075;
+      document.getElementById('vehPasajeros').value = '5 a 7 pasajeros (3 Filas / XL)';
+    } else if (tipo === 'van_grande') {
+      document.getElementById('kmPorGalon').value = 24;
+      document.getElementById('costoMant').value = (0.085 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.095;
+      document.getElementById('vehPasajeros').value = '8 o más pasajeros (Minivan / Panel)';
     } else if (tipo === 'diesel') {
       document.getElementById('kmPorGalon').value = 38;
-      document.getElementById('costoMant').value = (0.07 + factorAnio).toFixed(2);
-      document.getElementById('costoDesgaste').value = 0.08;
+      document.getElementById('costoMant').value = (0.065 + factorAnio).toFixed(3);
+      document.getElementById('costoDesgaste').value = 0.075;
     }
     guardarVehiculo();
   }
 
   function aplicarPrecioCombustible() {
     const comb = document.getElementById('vehCombustible').value;
-    if (comb === '91') document.getElementById('precioGalon').value = '3.45';
-    if (comb === '95') document.getElementById('precioGalon').value = '3.68';
-    if (comb === 'diesel') document.getElementById('precioGalon').value = '3.25';
+    if (comb === '91') document.getElementById('precioGalon').value = '3.86';
+    if (comb === '95') document.getElementById('precioGalon').value = '4.05';
+    if (comb === 'diesel') document.getElementById('precioGalon').value = '3.45';
     guardarVehiculo();
   }
 
@@ -1026,6 +1039,7 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       marca: document.getElementById('vehMarca').value,
       modelo: document.getElementById('vehModelo').value,
       anio: document.getElementById('vehAnio').value,
+      pasajeros: document.getElementById('vehPasajeros').value,
       tipo: document.getElementById('vehTipo').value,
       comb: document.getElementById('vehCombustible').value,
       galon: document.getElementById('precioGalon').value,
@@ -1033,27 +1047,29 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       mant: document.getElementById('costoMant').value,
       desg: document.getElementById('costoDesgaste').value
     };
-    localStorage.setItem('vcp_vehiculo', JSON.stringify(datos));
+    localStorage.setItem('vcp_vehiculo_v4', JSON.stringify(datos));
     document.getElementById('resumenCostoKm').innerHTML =
-      `Costo operativo total de tu vehículo: <strong>$${costoPorKmVehiculo().toFixed(2)} / km</strong>`;
+      `Costo operativo aproximado de tu vehículo (${datos.pasajeros}): <strong>$${costoPorKmVehiculo().toFixed(2)} / km</strong>`;
     evaluarViaje();
   }
 
   function cargarVehiculo() {
-    const saved = JSON.parse(localStorage.getItem('vcp_vehiculo') || 'null');
+    const saved = JSON.parse(localStorage.getItem('vcp_vehiculo_v4') || 'null');
     if (saved) {
-      document.getElementById('vehMarca').value = saved.marca || '';
-      document.getElementById('vehModelo').value = saved.modelo || '';
-      document.getElementById('vehAnio').value = saved.anio || '2020';
-      document.getElementById('vehTipo').value = saved.tipo || 'sedan_eco';
+      document.getElementById('vehMarca').value = saved.marca || 'Toyota';
+      document.getElementById('vehModelo').value = saved.modelo || 'Raize 1.2L';
+      document.getElementById('vehAnio').value = saved.anio || '2024';
+      document.getElementById('vehPasajeros').value = saved.pasajeros || 'Hasta 5 pasajeros (Estándar)';
+      document.getElementById('vehTipo').value = saved.tipo || 'raize_eco';
       document.getElementById('vehCombustible').value = saved.comb || '91';
-      document.getElementById('precioGalon').value = saved.galon || '3.45';
-      document.getElementById('kmPorGalon').value = saved.rend || '42';
-      document.getElementById('costoMant').value = saved.mant || '0.05';
-      document.getElementById('costoDesgaste').value = saved.desg || '0.06';
+      document.getElementById('precioGalon').value = saved.galon || '3.86';
+      document.getElementById('kmPorGalon').value = saved.rend || '51';
+      document.getElementById('costoMant').value = saved.mant || '0.04';
+      document.getElementById('costoDesgaste').value = saved.desg || '0.045';
     }
+    const pas = document.getElementById('vehPasajeros').value;
     document.getElementById('resumenCostoKm').innerHTML =
-      `Costo operativo total de tu vehículo: <strong>$${costoPorKmVehiculo().toFixed(2)} / km</strong>`;
+      `Costo operativo aproximado de tu vehículo (${pas}): <strong>$${costoPorKmVehiculo().toFixed(2)} / km</strong>`;
   }
 
   function agregarCarrera() {
@@ -1077,7 +1093,7 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       ...m
     });
     localStorage.setItem('vcp_carreras', JSON.stringify(carreras));
-    alert(`✅ Carrera guardada (${modoActual}: $${m.gananciaNeta.toFixed(2)} netos orientativos).`);
+    alert(`✅ Carrera guardada (${modoActual}: $${m.gananciaNeta.toFixed(2)} netos aproximados).`);
   }
 
   function renderJornada() {
@@ -1087,7 +1103,8 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
     const marca = document.getElementById('vehMarca').value.trim();
     const modelo = document.getElementById('vehModelo').value.trim();
     const anio = document.getElementById('vehAnio').value;
-    document.getElementById('jorVehiculo').textContent = (marca || modelo) ? `${marca} ${modelo} (${anio})` : 'Vehículo configurado';
+    const pas = document.getElementById('vehPasajeros').value;
+    document.getElementById('jorVehiculo').textContent = (marca || modelo) ? `${marca} ${modelo} (${anio}) • ${pas}` : `Toyota Raize 1.2L (2024)`;
 
     let km = 0, bruto = 0, apps = 0, carro = 0, neta = 0;
     const lista = document.getElementById('listaCarreras');
@@ -1108,7 +1125,7 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
         </div>
         <div style="display:flex; justify-content:space-between;">
           <span>Cobrado: $${c.tarifa.toFixed(2)} (${c.km} km)</span>
-          <strong style="color:${c.gananciaNeta >= 0 ? 'var(--green)' : 'var(--red)'};">Neta: $${c.gananciaNeta.toFixed(2)}</strong>
+          <strong style="color:${c.gananciaNeta >= 0 ? 'var(--green)' : 'var(--red)'};">Neta aprox.: $${c.gananciaNeta.toFixed(2)}</strong>
         </div>
       `;
       lista.appendChild(div);
@@ -1137,8 +1154,8 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       `🏁 Carreras: ${carreras.length} | Distancia: ${km.toFixed(1)} km\n` +
       `💵 Cobrado Bruto: $${bruto.toFixed(2)}\n` +
       `📱 Comisiones + Peajes: -$${apps.toFixed(2)}\n` +
-      `⛽ Combustible + Mant. + Desgaste: -$${carro.toFixed(2)}\n` +
-      `✅ *GANANCIA NETA ORIENTATIVA: $${neta.toFixed(2)}*`;
+      `⛽ Fondo Gasolina + Aceite + Llantas: -$${carro.toFixed(2)}\n` +
+      `✅ *GANANCIA NETA APROXIMADA: $${neta.toFixed(2)}*`;
 
     navigator.clipboard.writeText(texto).then(() => {
       alert('📋 Reporte diario copiado. Pégalo en WhatsApp.');
@@ -1214,7 +1231,7 @@ https://dc257508-source.github.io/viaja-claro-panama/</div>
       `🪪 Cédula / ID: ${cedula}\n` +
       `💳 Plan elegido: [ ] $5.00 (1 mes)  /  [ ] $12.00 (3 meses)\n` +
       `📲 Pago vía: ${yappy}\n` +
-      `✅ Acepto condiciones de uso (app local sin recopilación de datos; cálculos orientativos).`;
+      `✅ Acepto condiciones de uso (app local sin recopilación de datos; cálculos aproximados y orientativos).`;
 
     navigator.clipboard.writeText(msg).then(() => {
       alert('📋 Mensaje de activación copiado. Pégalo en WhatsApp junto con tu comprobante de Yappy.');
